@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Família ou Execução Fiscal · Comparativo · R&amp;L Advocacia · Pongui</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Outfit:wght@200;300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0a0908;
+  --bg-2: #13110f;
+  --bg-card: #1a1714;
+  --ink: #f5f1ea;
+  --ink-soft: #a8a096;
+  --ink-dim: #6b6459;
+  --orange: #ff8a3d;
+  --orange-deep: #e56a1f;
+  --orange-soft: rgba(255,138,61,0.12);
+  --orange-glow: rgba(255,138,61,0.25);
+  --green: #86c94a;
+  --green-soft: rgba(134,201,74,0.12);
+  --blue: #5ec1d4;
+  --blue-soft: rgba(94,193,212,0.12);
+  --rule: rgba(245,241,234,0.08);
+  --serif: 'Fraunces', Georgia, serif;
+  --sans: 'Outfit', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-weight: 300;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+::selection { background: var(--orange); color: var(--bg); }
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.35;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.4'/%3E%3C/svg%3E");
+}
+
+.container { max-width: 1180px; margin: 0 auto; padding: 0 40px; position: relative; z-index: 2; }
+@media (max-width: 768px) { .container { padding: 0 24px; } }
+
+/* ========== HERO ========== */
+.hero {
+  padding: 110px 0 80px;
+  position: relative;
+  overflow: hidden;
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  top: -200px; right: -200px;
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, var(--orange-glow) 0%, transparent 70%);
+  filter: blur(40px);
+  pointer-events: none;
+}
+.hero-eyebrow {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 32px;
+  display: flex; align-items: center; gap: 12px;
+}
+.hero-eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 32px; height: 1px;
+  background: var(--orange);
+}
+.hero h1 {
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: clamp(40px, 6.8vw, 82px);
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  margin-bottom: 36px;
+  max-width: 1100px;
+}
+.hero h1 em {
+  color: var(--orange);
+  font-style: italic;
+  font-weight: 400;
+}
+.hero-lead {
+  font-size: clamp(17px, 1.6vw, 20px);
+  line-height: 1.55;
+  color: var(--ink-soft);
+  max-width: 800px;
+  font-weight: 300;
+  margin-bottom: 48px;
+}
+
+/* Hero insight box */
+.hero-insight {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 28px;
+  background: rgba(255,138,61,0.06);
+  border: 1px solid rgba(255,138,61,0.25);
+  border-radius: 4px;
+}
+.hero-insight-num {
+  font-family: var(--serif);
+  font-size: 44px;
+  font-weight: 400;
+  color: var(--orange);
+  letter-spacing: -0.02em;
+  font-style: italic;
+  line-height: 1;
+}
+.hero-insight-text {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  line-height: 1.6;
+}
+.hero-insight-text strong { color: var(--ink); font-weight: 500; }
+
+/* ========== SECTIONS ========== */
+section {
+  padding: 90px 0;
+  position: relative;
+}
+section.alt { background: var(--bg-2); }
+
+.section-num {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 20px;
+}
+.section-num::before { content: '— '; color: var(--orange); }
+
+.section-title {
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  margin-bottom: 20px;
+  max-width: 900px;
+}
+.section-title em { color: var(--orange); font-style: italic; font-weight: 400; }
+
+.section-lead {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ink-soft);
+  max-width: 800px;
+  margin-bottom: 40px;
+}
+
+/* ========== VOLUME COMPARATIVO ========== */
+.volume-comparativo {
+  margin-top: 40px;
+  background: var(--bg-card);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  padding: 44px;
+}
+@media (max-width: 768px) { .volume-comparativo { padding: 28px; } }
+
+.volume-titulo {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.volume-barras {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.volume-linha {
+  display: grid;
+  grid-template-columns: 220px 1fr auto;
+  align-items: center;
+  gap: 20px;
+}
+@media (max-width: 768px) {
+  .volume-linha { grid-template-columns: 1fr; gap: 8px; }
+}
+
+.volume-rotulo {
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+.volume-rotulo small {
+  display: block;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 400;
+  margin-top: 6px;
+}
+.volume-linha.fam .volume-rotulo small { color: var(--green); }
+.volume-linha.fis .volume-rotulo small { color: var(--blue); }
+
+.volume-barra-wrap {
+  height: 36px;
+  background: rgba(245,241,234,0.04);
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+}
+.volume-barra {
+  height: 100%;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--bg);
+  font-weight: 500;
+  transition: width 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+  min-width: 60px;
+}
+.volume-linha.fam .volume-barra {
+  background: linear-gradient(90deg, var(--green) 0%, rgba(134,201,74,0.7) 100%);
+}
+.volume-linha.fis .volume-barra {
+  background: linear-gradient(90deg, var(--blue) 0%, rgba(94,193,212,0.7) 100%);
+}
+
+.volume-valor {
+  font-family: var(--serif);
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+.volume-linha.fam .volume-valor { color: var(--green); }
+.volume-linha.fis .volume-valor { color: var(--blue); }
+
+.volume-rodape {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--rule);
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--ink-dim);
+  line-height: 1.65;
+  text-align: center;
+}
+.volume-rodape strong { color: var(--ink-soft); font-weight: 500; }
+
+/* ========== ANÁLISE OPERACIONAL ========== */
+.analise-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 32px;
+}
+@media (max-width: 768px) { .analise-grid { grid-template-columns: 1fr; } }
+
+.analise-coluna {
+  background: var(--bg-card);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.analise-coluna.fam { border-top: 3px solid var(--green); }
+.analise-coluna.fis { border-top: 3px solid var(--blue); }
+
+.analise-header {
+  padding: 28px 32px 20px;
+  border-bottom: 1px solid var(--rule);
+}
+.analise-header-tag {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.analise-coluna.fam .analise-header-tag { color: var(--green); }
+.analise-coluna.fis .analise-header-tag { color: var(--blue); }
+.analise-header h3 {
+  font-family: var(--serif);
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+}
+
+.analise-criterios {
+  padding: 8px 32px 24px;
+}
+.analise-criterio {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.analise-criterio:last-child { border-bottom: none; }
+.analise-criterio-label {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-dim);
+  margin-bottom: 8px;
+}
+.analise-criterio-valor {
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+  margin-bottom: 6px;
+}
+.analise-criterio-nota {
+  font-size: 13.5px;
+  color: var(--ink-soft);
+  line-height: 1.55;
+}
+
+/* ========== FONTE ========== */
+.fonte-info {
+  margin-top: 24px;
+  padding: 16px 20px;
+  background: rgba(245,241,234,0.02);
+  border-left: 2px solid var(--rule);
+  border-radius: 0 4px 4px 0;
+  font-family: var(--mono);
+  font-size: 11px;
+  line-height: 1.65;
+  color: var(--ink-dim);
+}
+.fonte-info strong { color: var(--ink-soft); font-weight: 500; }
+
+/* ========== PERGUNTA FINAL ========== */
+.pergunta-final {
+  padding: 100px 0;
+  background: var(--bg);
+}
+.pergunta-final h2 {
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: clamp(30px, 4.5vw, 54px);
+  line-height: 1.08;
+  letter-spacing: -0.028em;
+  margin-bottom: 24px;
+  max-width: 900px;
+}
+.pergunta-final h2 em { color: var(--orange); font-style: italic; font-weight: 400; }
+
+.escolha-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 48px;
+}
+@media (max-width: 768px) { .escolha-grid { grid-template-columns: 1fr; } }
+
+.escolha-card {
+  padding: 36px 32px;
+  border-radius: 4px;
+  position: relative;
+}
+.escolha-card.fam {
+  background: rgba(134,201,74,0.05);
+  border: 1px solid rgba(134,201,74,0.3);
+}
+.escolha-card.fis {
+  background: rgba(94,193,212,0.05);
+  border: 1px solid rgba(94,193,212,0.3);
+}
+
+.escolha-tag {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.escolha-card.fam .escolha-tag { color: var(--green); }
+.escolha-card.fis .escolha-tag { color: var(--blue); }
+
+.escolha-card h4 {
+  font-family: var(--serif);
+  font-size: 26px;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  margin-bottom: 18px;
+  line-height: 1.2;
+}
+.escolha-card p {
+  font-size: 14.5px;
+  color: var(--ink-soft);
+  line-height: 1.65;
+  margin-bottom: 12px;
+}
+.escolha-card p:last-child { margin-bottom: 0; }
+.escolha-card strong { color: var(--ink); font-weight: 500; }
+
+/* ========== RECOMENDAÇÃO ========== */
+.recomendacao {
+  padding: 120px 0;
+  position: relative;
+  overflow: hidden;
+}
+.recomendacao::before {
+  content: '';
+  position: absolute;
+  bottom: -200px; left: -200px;
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, var(--orange-glow) 0%, transparent 70%);
+  filter: blur(40px);
+  pointer-events: none;
+}
+.rec-tag {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 28px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 14px;
+  border: 1px solid var(--orange);
+  border-radius: 2px;
+}
+.recomendacao h2 {
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: clamp(32px, 4.8vw, 60px);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  margin-bottom: 36px;
+  max-width: 1000px;
+}
+.recomendacao h2 em {
+  color: var(--orange);
+  font-style: italic;
+  font-weight: 400;
+}
+.rec-body { max-width: 820px; }
+.rec-body p {
+  font-size: 16.5px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+  margin-bottom: 20px;
+}
+.rec-body p strong { color: var(--ink); font-weight: 500; }
+.rec-body p:first-of-type {
+  font-family: var(--serif);
+  font-size: 21px;
+  font-weight: 300;
+  line-height: 1.5;
+  color: var(--ink);
+  font-style: italic;
+  border-left: 2px solid var(--orange);
+  padding-left: 24px;
+  margin-bottom: 32px;
+}
+
+.signature {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-dim);
+  padding-top: 36px;
+  border-top: 1px solid var(--rule);
+  margin-top: 56px;
+}
+.signature span { color: var(--orange); }
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+</head>
+<body>
+
+<!-- ========== HERO ========== -->
+<div class="hero">
+  <div class="container">
+    <div class="hero-eyebrow">Comparativo · Decisão de tese</div>
+    <h1>Família ou execução fiscal: a escolha não é entre <em>boa e ruim</em>. É entre <em>previsível e arriscada</em>.</h1>
+    <p class="hero-lead">As duas teses foram cruzadas com dados de mercado, comportamento de busca real do cliente leigo e movimentos recentes do Judiciário. Este documento existe para que a decisão seja consciente — e não baseada em achismo, em qualquer direção.</p>
+
+    <div class="hero-insight">
+      <div class="hero-insight-num">~18×</div>
+      <div class="hero-insight-text">
+        Diferença de demanda agregada<br>
+        no mercado entre as duas teses
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== 01 · O QUE CADA TESE É ========== -->
+<section class="alt">
+  <div class="container">
+    <div class="section-num fade-in">01 · O que cada tese é, em uma linha</div>
+    <h2 class="section-title fade-in">Duas teses, duas <em>relações com o cliente</em>.</h2>
+    <p class="section-lead fade-in">Mais do que duas áreas do direito, são dois comportamentos de busca completamente diferentes. Entender essa diferença é o primeiro passo da decisão.</p>
+
+    <div class="analise-grid">
+      <div class="analise-coluna fam fade-in">
+        <div class="analise-header">
+          <div class="analise-header-tag">Tese A</div>
+          <h3>Família · Direito de família</h3>
+        </div>
+        <div class="analise-criterios">
+          <div class="analise-criterio">
+            <div class="analise-criterio-label">Cluster de demanda</div>
+            <div class="analise-criterio-valor">Amplo e maduro</div>
+            <div class="analise-criterio-nota">Divórcio, pensão, guarda, partilha, inventário. Demanda perene, palavras-chave bem precificadas no leilão.</div>
+          </div>
+          <div class="analise-criterio">
+            <div class="analise-criterio-label">Estado mental do cliente</div>
+            <div class="analise-criterio-valor">Resolutivo</div>
+            <div class="analise-criterio-nota">Decisão já tomada, busca quem conduz com competência. Compara 2-3 escritórios antes de fechar.</div>
+          </div>
+          <div class="analise-criterio">
+            <div class="analise-criterio-label">Portas de entrada viáveis</div>
+            <div class="analise-criterio-valor">Múltiplas</div>
+            <div class="analise-criterio-nota">Permite testar várias frentes simultaneamente. Se uma palavra performa mal, há outras para escalar.</div>
+          </div>
+          <div class="analise-criterio">
+            <div class="analise-criterio-label">Triagem comercial</div>
+            <div class="analise-criterio-valor">Simples</div>
+            <div class="analise-criterio-nota">Identificar consensual vs. litigioso já qualifica o lead. Tese juridicamente acessível.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="analise-coluna fis fade-in">
+        <div class="analise-header">
+          <div class="analise-header-tag">Tese B</div>
+          <h3>Tributário · Execução fiscal</h3>
+        </div>
+        <div class="analise-criterios">
+          <div class="analise-criterio">
+            <div class="analise-criterio-label">Cluster de demanda</div>
+            <div class="analise-criterio-valor">Estreito e técnico</div>
+            <div class="analise-criterio-nota">Cliente leigo não digita "execução fiscal" — busca pela dor: "minha conta foi bloqueada", "como me defender de cobrança da prefeitura".</div>
+          </div>
+          <div class="analise-criterio">
+            <div class="analise-criterio-label">Estado mental do cliente</div>
+            <div class="analise-criterio-valor">Defensivo, em urgência</div>
+            <div class="analise-criterio-nota">Conta bloqueada, citação judicial recebida, medo de perder patrimônio. Tende a fechar com quem responder primeiro.</div>
+          </div>
+          <div class="analise-criterio">
+            <div class="analise-criterio-label">Portas de entrada viáveis</div>
+            <div class="analise-criterio-valor">Essencialmente uma</div>
+            <div class="analise-criterio-nota">Desbloqueio de conta bancária. Outros termos do nicho têm volume residual ou competem com bancos no leilão.</div>
+          </div>
+          <div class="analise-criterio">
+            <div class="analise-criterio-label">Triagem comercial</div>
+            <div class="analise-criterio-valor">Técnica</div>
+            <div class="analise-criterio-nota">Exige análise de CDA, prescrição, valor da dívida e tipo de bloqueio antes de qualificar o lead.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 02 · A DEMANDA REAL DE MERCADO ========== -->
+<section>
+  <div class="container">
+    <div class="section-num fade-in">02 · A demanda real de mercado</div>
+    <h2 class="section-title fade-in">O leigo não digita <em>termos técnicos</em>. Ele digita a dor.</h2>
+    <p class="section-lead fade-in">A análise de demanda foi feita pelo agregado de comportamentos de busca em cada tema, considerando apenas as portas de entrada realmente viáveis para anúncio. Em execução fiscal, isso significa excluir termos disputados por bancos e fintechs e termos administrativos onde o lead vai para a Prefeitura, não para o advogado.</p>
+
+    <div class="volume-comparativo fade-in">
+      <div class="volume-titulo">Volume mensal estimado de buscas relacionadas · Brasil</div>
+
+      <div class="volume-barras">
+        <div class="volume-linha fam">
+          <div class="volume-rotulo">
+            Família
+            <small>Cluster amplo de demanda</small>
+          </div>
+          <div class="volume-barra-wrap">
+            <div class="volume-barra" style="width: 100%;">~ 40-50 mil buscas/mês</div>
+          </div>
+          <div class="volume-valor">~ 45.000</div>
+        </div>
+
+        <div class="volume-linha fis">
+          <div class="volume-rotulo">
+            Execução fiscal
+            <small>Portas de entrada viáveis</small>
+          </div>
+          <div class="volume-barra-wrap">
+            <div class="volume-barra" style="width: 5.5%;">~ 2-3 mil</div>
+          </div>
+          <div class="volume-valor">~ 2.500</div>
+        </div>
+      </div>
+
+      <div class="volume-rodape">
+        Diferença de mercado da ordem de <strong>15 a 20 vezes</strong> entre as duas teses.
+      </div>
+    </div>
+
+    <div class="fonte-info fade-in">
+      <strong>Metodologia e fontes:</strong> volume agregado estimado a partir de termos correlatos ao tema central, considerando os caminhos de busca que o cliente leigo efetivamente utiliza. Em família, o cluster abrange divórcio, pensão alimentícia, guarda, partilha, inventário e separação. Em execução fiscal, o cluster considera apenas os caminhos com leilão publicitário viável para escritório de advocacia. Dados a partir de estudos públicos de demanda jurídica (Landing Page Advogados, 2024), ferramentas de pesquisa de palavras-chave e benchmarks de mercado (Xequelab, JuriDigital, Grupo Nogueira, 2025). Estimativas em ordem de grandeza.
+    </div>
+  </div>
+</section>
+
+<!-- ========== 03 · O CONTEXTO QUE PESA NA DECISÃO ========== -->
+<section class="alt">
+  <div class="container">
+    <div class="section-num fade-in">03 · Os movimentos do setor que pesam na decisão</div>
+    <h2 class="section-title fade-in">Cada tese carrega <em>contextos próprios</em> dos últimos 18 meses.</h2>
+    <p class="section-lead fade-in">As duas teses tiveram movimentos relevantes no mercado e no Judiciário recentemente. Esses contextos não definem a decisão sozinhos, mas precisam ser considerados.</p>
+
+    <div class="analise-grid">
+      <div class="analise-coluna fam fade-in">
+        <div class="analise-header">
+          <div class="analise-header-tag">Família · Contexto</div>
+          <h3>Mercado estável, leilão maduro</h3>
+        </div>
+        <div class="analise-criterios">
+          <div class="analise-criterio">
+            <div class="analise-criterio-label">Demanda</div>
+            <div class="analise-criterio-valor">Perene</div>
+            <div class="analise-criterio-nota">Volume estável de busca há anos. Não há movimento de extinção em massa, mudança regulatória recente ou disrupção tecnológica afetando o nicho.</div>
+          </div>
+          <div class="analise-criterio">
+            <div class="analise-criterio-label">Concorrência publicitária</div>
+            <div class="analise-criterio-valor">Alta em capitais, baixa em periferia</div>
+            <div class="analise-criterio-nota">Escritórios grandes dominam SP, RJ, BH. Cidades médias e estados periféricos têm leilão aberto e CPC mais saudável.</div>
+          </div>
+          <div class="analise-criterio">
+            <div class="analise-criterio-label">Risco principal</div>
+            <div class="analise-criterio-valor">Cliente "shopping"</div>
+            <div class="analise-criterio-nota">Cliente compara orçamentos e pode puxar o ticket para baixo em mercados saturados. Ticket inicial sugerido entre R$ 2.000 e R$ 2.500.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="analise-coluna fis fade-in">
+        <div class="analise-header">
+          <div class="analise-header-tag">Execução fiscal · Contexto</div>
+          <h3>Mercado em transformação após decisões do CNJ e STF</h3>
+        </div>
+        <div class="analise-criterios">
+          <div class="analise-criterio">
+            <div class="analise-criterio-label">Demanda</div>
+            <div class="analise-criterio-valor">Em transformação</div>
+            <div class="analise-criterio-nota">Tema 1.184 do STF (dez/2023) e Resolução 547/2024 do CNJ levaram à extinção de 7,5 milhões de execuções de baixo valor em 2024.</div>
+          </div>
+          <div class="analise-criterio">
+            <div class="analise-criterio-label">Concorrência publicitária</div>
+            <div class="analise-criterio-valor">Menor, mas dependente</div>
+            <div class="analise-criterio-nota">Leilão mais limpo que família (sem bancos), mas dependência de uma única porta deixa a campanha vulnerável a oscilações de CPC.</div>
+          </div>
+          <div class="analise-criterio">
+            <div class="analise-criterio-label">Risco principal</div>
+            <div class="analise-criterio-valor">Lead inviável</div>
+            <div class="analise-criterio-nota">Parte dos leads chega com dívida abaixo do mínimo viável (R$ 3.500) ou já passível de extinção administrativa, sem honorário.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="fonte-info fade-in">
+      <strong>Fontes:</strong> Relatório Justiça em Números do CNJ (2024-2025). Resolução CNJ 547/2024 e Tema 1.184 do STF (RE 1.355.208, julgado em 19/12/2023). Honorários de referência das tabelas OAB-SP, OAB-BA e OAB-SE (2024/2025).
+    </div>
+  </div>
+</section>
+
+<!-- ========== 04 · A PERGUNTA QUE PRECISA SER RESPONDIDA ========== -->
+<div class="pergunta-final">
+  <div class="container">
+    <div class="section-num fade-in">04 · A pergunta que vocês precisam responder</div>
+    <h2 class="fade-in">Não é "qual é melhor". É <em>qual combina com o momento de vocês</em>.</h2>
+    <p class="section-lead fade-in">As duas teses são viáveis. A diferença está no perfil de cada caminho — e no que cada um exige da operação interna do escritório.</p>
+
+    <div class="escolha-grid">
+      <div class="escolha-card fam fade-in">
+        <div class="escolha-tag">Tese A · Família</div>
+        <h4>Faz sentido se vocês querem previsibilidade</h4>
+        <p>Demanda ampla e estável, múltiplas portas de entrada e triagem comercial simples permitem que a campanha calibre mais rapidamente. O lead chega mais limpo, o algoritmo do Google encontra padrões de público em menos tempo.</p>
+        <p><strong>Exige da operação:</strong> capacidade de responder com agilidade no WhatsApp e fechar consensuais simples sem fricção.</p>
+      </div>
+
+      <div class="escolha-card fis fade-in">
+        <div class="escolha-tag">Tese B · Execução fiscal</div>
+        <h4>Faz sentido se vocês querem upside maior por contrato</h4>
+        <p>Cliente em urgência fecha mais rápido e tende a aceitar ticket mais alto quando o valor da dívida é significativo. Um único contrato com dívida grande pode superar o resultado de vários contratos de família.</p>
+        <p><strong>Exige da operação:</strong> resposta imediata (lead em pânico não espera), triagem técnica rigorosa para descartar leads inviáveis, e tolerância à variância — alguns meses entregam muito, outros pouco.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== 05 · RECOMENDAÇÃO ========== -->
+<div class="recomendacao">
+  <div class="container">
+    <div class="rec-tag fade-in">Recomendação Pongui</div>
+    <h2 class="fade-in">A leitura que faço, depois de cruzar <em>todos os dados</em>.</h2>
+
+    <div class="rec-body">
+      <p class="fade-in">As duas teses são viáveis. Mas para a fase inicial da operação de vocês, família entrega vantagens estruturais que execução fiscal não consegue oferecer no mesmo prazo.</p>
+
+      <p class="fade-in"><strong>O argumento mais forte é estrutural, não de preferência.</strong> Família tem cluster de demanda em uma ordem de grandeza maior que execução fiscal, o que significa que o algoritmo do Google encontra padrões de público em menos tempo e a campanha calibra mais rápido. Tem também múltiplas portas de entrada — se uma palavra-chave performa mal, há outras cinco para testar e escalar. Em execução fiscal, a campanha depende essencialmente de uma única porta (desbloqueio de conta bancária), o que aumenta o risco operacional nos primeiros meses.</p>
+
+      <p class="fade-in"><strong>Execução fiscal é boa tese, mas para outro momento.</strong> O upside existe — um cliente com dívida grande pode pagar a operação do trimestre inteiro. E o cliente em pânico tem urgência altíssima, o que favorece o fechamento rápido. Mas a tese exige resposta imediata (cliente em desespero não espera), triagem técnica especializada para filtrar leads inviáveis, e tolerância à variância de mês a mês. Para um escritório consolidado com equipe dedicada de atendimento, é excelente. Para uma operação ainda construindo confiança no canal de tráfego, é apostar muito em pouca margem de manobra.</p>
+
+      <p class="fade-in"><strong>Minha recomendação: começar com família.</strong> Não porque execução fiscal seja inferior, mas porque a fase inicial premia previsibilidade, velocidade de calibragem e multiplicidade de testes. Família entrega essas três coisas. Quando a operação de família estiver gerando caixa nos meses 3 e 4, abre-se espaço para testar execução fiscal como segunda frente — aproveitando o aprendizado da primeira campanha e a confiança operacional construída entre nós.</p>
+
+      <p class="fade-in" style="font-family:var(--mono);font-size:13px;color:var(--ink-dim);font-style:normal;border:none;padding:0;line-height:1.7;">Esta é uma opinião profissional baseada nos dados apresentados. A decisão final é sempre de vocês, e respeito qualquer caminho escolhido — execução fiscal é uma tese válida, e se a preferência for por ela, a Pongui executa com o mesmo cuidado e dedicação.</p>
+
+      <div class="signature fade-in">
+        Daniel Padilha · <span>CEO · Pongui Marketing Jurídico</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
